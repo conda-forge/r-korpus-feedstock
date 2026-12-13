@@ -3,7 +3,7 @@
 
 package:
   name: r-korpus
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: bccec4a1fc2ef7328857b1601f523b45445b8fa1cdac9092b16ff9a333615eb8
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
